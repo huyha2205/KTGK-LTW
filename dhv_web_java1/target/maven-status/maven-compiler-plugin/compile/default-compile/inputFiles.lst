@@ -1,0 +1,11 @@
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/dao/ProductDAO.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/dao/UserDAO.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/model/Product.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/servlet/AddProductServlet.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/servlet/DeleteProductServlet.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/servlet/EditProductServlet.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/servlet/LoginServlet.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/servlet/ProductServlet.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/util/DBConnection.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/util/PasswordUtil.java
+/workspaces/KTGK-LTW/dhv_web_java1/src/main/java/util/RedirectUtil.java
